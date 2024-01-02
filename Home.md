@@ -8,3 +8,6 @@
 
 - It makes sense to use pin 12 for the extra light control as a standardization through out the units.
 
+### Node 2 Dock turnout
+
+- Node 2 T2 dock turnout and signals and 5 sensors closed 110 thrown 70
