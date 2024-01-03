@@ -12,6 +12,8 @@
 
 - Node 2 T2 dock turnout and signals and 5 sensors closed 110 thrown 70
 
-### Node 3 Dock crossover Platform 1/2 closed 35 thrown 110
+### Node 3 Dock crossover 
+- Platform 1/2 closed 35 thrown 110
 
-### Node 4 Crossover with turnout 3 closed 110 thrown 40
+### Node 4 Crossover 
+- jmri controlled with turnout 3 closed 110 thrown 40
